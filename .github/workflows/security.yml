@@ -1,0 +1,15 @@
+name: VulnMiner Security
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+jobs:
+  security:
+    uses: Elxicor/VulnMiner/.github/workflows/security.yml@2c3167949831f4cca62eaef4bb0ddaa14498d1da
+    with:
+      tool_repository: Elxicor/VulnMiner
+      tool_ref: 2c3167949831f4cca62eaef4bb0ddaa14498d1da
